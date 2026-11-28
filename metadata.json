@@ -1,0 +1,6 @@
+{
+  "name": "LanLedger",
+  "description": "Voice-first digital bookkeeping and khata ledger for Indian retail shopkeepers in Tamil, Hindi, Kannada, and English.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
